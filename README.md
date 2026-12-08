@@ -135,6 +135,11 @@ Developed and demonstrated a production-ready solution, advancing to the final s
 
 Successfully cleared institutional and preliminary evaluations for participation in SIH.
 
+## 📈 GitHub Contribution Graph
+
+[![Rishi's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rishirithesh&theme=github-compact)](https://github.com/rishirithesh)
+
+
 </td>
 </tr>
 </table>
